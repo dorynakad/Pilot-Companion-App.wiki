@@ -11,19 +11,13 @@
 ### Attendees: 
 *  Julia Chihata
 *  Dory Nakad
-*  
-* 
-* 
 
 **Meeting Notes**:
 * Did Opportunity statements 
-*
-*
-*
 
 **Suggestions for next meeting**:
-*Evaluate the opportunity statements
-*Ranking Them
-*Team blog
-*Statement of the team wishing to participate in remote meetings
-*Originality form
+*Evaluate the opportunity statements*
+*Ranking Them*
+*Team blog*
+*Statement of the team wishing to participate in remote meetings*
+*Originality form*
