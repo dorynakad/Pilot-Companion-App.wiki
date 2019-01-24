@@ -4,7 +4,7 @@
 
 **Start time** - 2:15
 
-**End time** - 
+**End time** - 3:15
 
 **Agenda**: To formerly meet and discuss milestone 1.
 
@@ -16,8 +16,8 @@
 * Did Opportunity statements 
 
 **Suggestions for next meeting**:
-*Evaluate the opportunity statements*
-*Ranking Them*
-*Team blog*
-*Statement of the team wishing to participate in remote meetings*
-*Originality form*
+*  Evaluate the opportunity statements
+*  Ranking Them
+*  Team blog
+*  Statement of the team wishing to participate in remote meetings
+*  Originality form
