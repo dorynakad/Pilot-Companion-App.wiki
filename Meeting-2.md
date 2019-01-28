@@ -4,7 +4,7 @@
 
 **Start time** - 1:00
 
-**End time** - 
+**End time** - 2:30
 
 **Agenda**:Continuing meeting for milestone 1.
 
@@ -14,10 +14,10 @@
 *  Dimitar Zhekov
 
 **Meeting Notes**:
-* Did  
+* Finalized the mission statement.
+* Finished the opportunity statements table.
 
 **Suggestions for next meeting**:
-*  Evaluate the opportunity statements
 *  Ranking Them
 *  Team blog
 *  Statement of the team wishing to participate in remote meetings
