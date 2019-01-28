@@ -6,7 +6,7 @@
 
 **End time** - 2:30
 
-**Agenda**:Finalizing the milestone 1:
+**Agenda**:Continuing the milestone 1:
 
 ### Attendees: 
 *  Julia 
@@ -17,9 +17,9 @@
 
 **Meeting Notes**:
 * Ranked the opportunity statement
-* Mission statement 
+* Mission statements 
+* Expectation of originality 
 
 **Suggestions for next meeting**:
 *  Team blog
 *  Statement of the team wishing to participate in remote meetings
-*  Originality form
