@@ -19,7 +19,8 @@
 * Ranked the opportunity statement
 * Mission statements 
 * Expectation of originality 
+* Dvided the rest of the tasks on the teammates 
 
 **Suggestions for next meeting**:
-*  Team blog
+*  See the Team blog
 *  Statement of the team wishing to participate in remote meetings
